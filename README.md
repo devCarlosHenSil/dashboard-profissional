@@ -6,7 +6,7 @@
 ![GitHub stars](https://img.shields.io/github/stars/devCarlosHenSil/dashboard-profissional?style=social)
 
 🔗 **Demo online (GitHub Pages):**  
-(em breve após o deploy)
+https://devCarlosHenSil.github.io/dashboard-profissional/
 
 ---
 
