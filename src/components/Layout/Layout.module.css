@@ -1,0 +1,11 @@
+.container {
+  display: flex;
+  height: calc(100vh - 60px);
+  background-color: #f4f6f8;
+}
+
+.content {
+  flex: 1;
+  padding: 32px;
+  overflow-y: auto;
+}

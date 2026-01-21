@@ -1,0 +1,22 @@
+.sidebar {
+  width: 220px;
+  background-color: #111827;
+  color: #ffffff;
+  height: 100%;
+  padding: 24px;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar li {
+  margin-bottom: 16px;
+  cursor: pointer;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.sidebar li:hover {
+  opacity: 1;
+}
